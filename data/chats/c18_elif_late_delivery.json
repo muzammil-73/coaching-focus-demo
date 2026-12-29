@@ -1,0 +1,24 @@
+{
+  "chat_id": "c18",
+  "rep": "Elif",
+  "kind": "late_delivery",
+  "topic": "a desk delayed by a week",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "Got an email saying my desk is delayed a week. I start a new job from home on Monday!"
+    },
+    {
+      "from": "rep",
+      "text": "A week's delay with a Monday start isn't great timing, sorry. The new delivery date is the 16th."
+    },
+    {
+      "from": "customer",
+      "text": "So what do I do until then?"
+    },
+    {
+      "from": "rep",
+      "text": "The desk will be delivered on the 16th between 8 and 6. The courier will send a text on the day."
+    }
+  ]
+}

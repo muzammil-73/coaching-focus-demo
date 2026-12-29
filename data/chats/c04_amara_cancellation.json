@@ -1,0 +1,32 @@
+{
+  "chat_id": "c04",
+  "rep": "Amara",
+  "kind": "cancellation",
+  "topic": "cancelling a refill plan",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "Please cancel my candle refill plan. I've lost my job and need to cut everything back."
+    },
+    {
+      "from": "rep",
+      "text": "I'm sorry, losing a job is a lot to deal with, and of course you want to trim the bills."
+    },
+    {
+      "from": "customer",
+      "text": "Thanks. Do I need to do anything?"
+    },
+    {
+      "from": "rep",
+      "text": "No, the candle plan is cancelled as of today and you won't be charged again."
+    },
+    {
+      "from": "customer",
+      "text": "OK, thank you."
+    },
+    {
+      "from": "rep",
+      "text": "You're welcome. Take care of yourself."
+    }
+  ]
+}

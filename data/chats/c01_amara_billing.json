@@ -1,0 +1,32 @@
+{
+  "chat_id": "c01",
+  "rep": "Amara",
+  "kind": "billing",
+  "topic": "an order charged twice",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "Hi, I ordered one set of linen curtains but my bank shows two payments of $64."
+    },
+    {
+      "from": "rep",
+      "text": "Hi, thanks for writing in. Two $64 payments for one set of curtains, I can see both of them here."
+    },
+    {
+      "from": "customer",
+      "text": "Right. That second one has left me short for rent this week."
+    },
+    {
+      "from": "rep",
+      "text": "Oh no, being short the week rent is due is a horrible spot to be in, and it came from our side."
+    },
+    {
+      "from": "customer",
+      "text": "So what happens now?"
+    },
+    {
+      "from": "rep",
+      "text": "Duplicate payments go to the billing team. The form is on the Payments page and refunds usually take five working days."
+    }
+  ]
+}

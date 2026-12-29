@@ -1,0 +1,32 @@
+{
+  "chat_id": "c21",
+  "rep": "Farid",
+  "kind": "damaged_or_missing",
+  "topic": "a missing set of mugs",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "My box had the plates but not the mugs. I've got eight people coming for lunch on Sunday."
+    },
+    {
+      "from": "rep",
+      "text": "I'm sorry for the inconvenience. The plates arrived and the mugs did not, correct?"
+    },
+    {
+      "from": "customer",
+      "text": "Correct. Eight people, no mugs."
+    },
+    {
+      "from": "rep",
+      "text": "Sorry again. I will request the mugs from the warehouse today."
+    },
+    {
+      "from": "customer",
+      "text": "Will they be here by Sunday?"
+    },
+    {
+      "from": "rep",
+      "text": "Standard delivery is three to four days, so Sunday is possible."
+    }
+  ]
+}

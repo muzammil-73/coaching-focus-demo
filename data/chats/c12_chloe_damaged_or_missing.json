@@ -1,0 +1,32 @@
+{
+  "chat_id": "c12",
+  "rep": "Chloe",
+  "kind": "damaged_or_missing",
+  "topic": "a cracked mirror",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "My mirror arrived with a crack across the corner. I don't want a replacement, I'd like a refund."
+    },
+    {
+      "from": "rep",
+      "text": "What a let-down, especially after waiting for it to arrive. I'll arrange a replacement myself right away!"
+    },
+    {
+      "from": "customer",
+      "text": "I said I don't want a replacement."
+    },
+    {
+      "from": "rep",
+      "text": "I understand how disappointing this is. I'll make sure the new mirror is packed with extra padding."
+    },
+    {
+      "from": "customer",
+      "text": "Refund, please. Not a new mirror."
+    },
+    {
+      "from": "rep",
+      "text": "I hear you, and I'll personally see this through. The replacement will be with you by Monday."
+    }
+  ]
+}

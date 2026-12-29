@@ -1,0 +1,32 @@
+{
+  "chat_id": "c11",
+  "rep": "Chloe",
+  "kind": "cancellation",
+  "topic": "cancelling an order before it shipped",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "I need to cancel order 5583, the grey armchair. We're moving and it won't fit the new place."
+    },
+    {
+      "from": "rep",
+      "text": "Moving is exciting but tiring, so I hope it's going well! Would 15% off change your mind about the armchair?"
+    },
+    {
+      "from": "customer",
+      "text": "No. It physically doesn't fit."
+    },
+    {
+      "from": "rep",
+      "text": "Totally fair. We also have a smaller armchair in the same grey!"
+    },
+    {
+      "from": "customer",
+      "text": "Just the cancellation please."
+    },
+    {
+      "from": "rep",
+      "text": "No problem, I'm cancelling the grey armchair now and I'll stay here until the refund shows as sent."
+    }
+  ]
+}

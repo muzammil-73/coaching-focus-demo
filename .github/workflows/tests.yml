@@ -1,0 +1,40 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04  # newer images have no Python 3.9
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13", "3.14", "3.15"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Validate the data (chats, coach scores and the example scorer file)
+        run: python src/validate_data.py examples/scorer_results_example.json
+
+      - name: Run the test suite
+        run: python -m pytest tests -q
+
+      - name: Build the page (it must match the committed one)
+        run: |
+          python src/build_demo.py
+          git diff --exit-code docs/index.html

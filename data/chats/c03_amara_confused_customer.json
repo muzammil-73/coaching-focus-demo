@@ -1,0 +1,32 @@
+{
+  "chat_id": "c03",
+  "rep": "Amara",
+  "kind": "confused_customer",
+  "topic": "a discount code that would not work",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "I'm lost. The WELCOME code says 'not eligible' but I've never shopped with you before?"
+    },
+    {
+      "from": "rep",
+      "text": "You're new here and the code still says 'not eligible', so let's look at why. It only works on orders over $50 and your basket is at $42."
+    },
+    {
+      "from": "customer",
+      "text": "Oh. It doesn't say that anywhere I can see."
+    },
+    {
+      "from": "rep",
+      "text": "Sorry for the confusion. The conditions are listed at the bottom of the offers page."
+    },
+    {
+      "from": "customer",
+      "text": "I guess I'll add something then."
+    },
+    {
+      "from": "rep",
+      "text": "That would work. The code can be entered again at checkout."
+    }
+  ]
+}

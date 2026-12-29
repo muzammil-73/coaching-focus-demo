@@ -1,0 +1,32 @@
+{
+  "chat_id": "c16",
+  "rep": "Diego",
+  "kind": "late_delivery",
+  "topic": "a cot due before a baby",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "The cot was due last week and the baby is due on the 20th. I'm starting to panic."
+    },
+    {
+      "from": "rep",
+      "text": "With the baby due on the 20th, no wonder you're starting to panic. Let's get this cot to you well before then."
+    },
+    {
+      "from": "customer",
+      "text": "Can you actually promise that?"
+    },
+    {
+      "from": "rep",
+      "text": "I can't promise the courier's part, but I've moved it to our own van for Thursday the 9th and I'm the one tracking it."
+    },
+    {
+      "from": "customer",
+      "text": "That's a relief."
+    },
+    {
+      "from": "rep",
+      "text": "Good. You have enough to think about, so leave the cot with me."
+    }
+  ]
+}

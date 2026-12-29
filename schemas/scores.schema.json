@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scores for a set of chats (from a coach or from any scorer)",
+  "type": "object",
+  "required": ["scorer", "scorer_type", "results"],
+  "additionalProperties": false,
+  "properties": {
+    "scorer": { "type": "string", "minLength": 1, "description": "The name shown on the page." },
+    "scorer_type": { "enum": ["human", "rules", "ai", "other"] },
+    "note": { "type": "string" },
+    "results": {
+      "type": "array",
+      "description": "One entry per chat. A chat the scorer did not score is simply left out.",
+      "items": {
+        "type": "object",
+        "required": ["chat_id", "acknowledgement", "empathy", "ownership"],
+        "additionalProperties": false,
+        "properties": {
+          "chat_id": { "type": "string" },
+          "acknowledgement": { "$ref": "#/$defs/skill_score" },
+          "empathy": { "$ref": "#/$defs/skill_score" },
+          "ownership": { "$ref": "#/$defs/skill_score" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "skill_score": {
+      "type": "object",
+      "required": ["score", "evidence", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "score": { "enum": ["Demonstrated", "Partly", "Not observed"] },
+        "evidence": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Words copied exactly from one of the rep's messages. May be null only when the score is Not observed."
+        },
+        "reason": { "type": "string", "minLength": 1, "description": "One sentence." },
+        "close_call": { "type": "string", "minLength": 1, "description": "Optional: why a reasonable person could score this differently." }
+      },
+      "if": { "properties": { "score": { "enum": ["Demonstrated", "Partly"] } } },
+      "then": { "properties": { "evidence": { "type": "string" } } }
+    }
+  }
+}

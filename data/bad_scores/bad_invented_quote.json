@@ -1,0 +1,24 @@
+{
+  "scorer": "Broken sample",
+  "scorer_type": "other",
+  "results": [
+    {
+      "chat_id": "c01",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "Two $64 payments for one set of curtains, I can see both of them here.",
+        "reason": "Repeats the customer's exact problem back and confirms it."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "I am so sorry, that must be awful for you.",
+        "reason": "Names what the mistake has done to this customer's week."
+      },
+      "ownership": {
+        "score": "Not observed",
+        "evidence": "Duplicate payments go to the billing team. The form is on the Payments page",
+        "reason": "Describes a process and leaves the customer to do it, with no offer to help."
+      }
+    }
+  ]
+}

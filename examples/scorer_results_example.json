@@ -1,0 +1,439 @@
+{
+  "scorer": "Stand-in scorer (not an AI)",
+  "scorer_type": "rules",
+  "note": "A rule-based stand-in, not an AI. It matches words and phrases.",
+  "results": [
+    {
+      "chat_id": "c01",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "Two $64 payments for one set of curtains, I can see both of them here.",
+        "reason": "Shares 3 key words with the customer."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "Oh no, being short the week rent is due is a horrible spot to be in, and it came from our side.",
+        "reason": "Found a feeling word or phrase."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "Two $64 payments for one set of curtains, I can see both of them here.",
+        "reason": "Found an offer to act, but no commitment to follow through."
+      }
+    },
+    {
+      "chat_id": "c02",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "So the parcel is three days late and the birthday is tomorrow.",
+        "reason": "Shares 2 key words with the customer."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "That must be really stressful when you planned ahead.",
+        "reason": "Found a feeling word or phrase."
+      },
+      "ownership": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no offer to help."
+      }
+    },
+    {
+      "chat_id": "c03",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "You're new here and the code still says 'not eligible', so let's look at why.",
+        "reason": "Shares 4 key words with the customer."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "Sorry for the confusion.",
+        "reason": "Found a general apology or nod."
+      },
+      "ownership": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no offer to help."
+      }
+    },
+    {
+      "chat_id": "c04",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "No, the candle plan is cancelled as of today and you won't be charged again.",
+        "reason": "Shares 3 key words with the customer."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "I'm sorry, losing a job is a lot to deal with, and of course you want to trim the bills.",
+        "reason": "Found a feeling word or phrase."
+      },
+      "ownership": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no offer to help."
+      }
+    },
+    {
+      "chat_id": "c05",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "I've read all three messages.",
+        "reason": "Shares 2 key words with the customer."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no feeling words."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'm sending the leg today by express, and I'll message you the tracking number myself before 5 pm.",
+        "reason": "Found a phrase of personal commitment."
+      }
+    },
+    {
+      "chat_id": "c06",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "Smashed on arrival, understood.",
+        "reason": "Shares 2 key words with the customer."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no feeling words."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "I'll get a replacement out today.",
+        "reason": "Found an offer to act, but no commitment to follow through."
+      }
+    },
+    {
+      "chat_id": "c07",
+      "acknowledgement": {
+        "score": "Partly",
+        "evidence": "I've booked that for you, so no more days off.",
+        "reason": "Shares one key word with the customer."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "Sorry about that.",
+        "reason": "Found a general apology or nod."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'll call the courier and stay on it until I have a date for you.",
+        "reason": "Found a phrase of personal commitment."
+      }
+    },
+    {
+      "chat_id": "c08",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "10 cm too wide, so you need the narrow version.",
+        "reason": "Shares 2 key words with the customer."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no feeling words."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'll keep an eye on the swap and message you once the new one is on the van.",
+        "reason": "Found a phrase of personal commitment."
+      }
+    },
+    {
+      "chat_id": "c09",
+      "acknowledgement": {
+        "score": "Partly",
+        "evidence": "The video covers every step!",
+        "reason": "Shares one key word with the customer."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no feeling words."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "Let me stay with you until it's standing.",
+        "reason": "Found a phrase of personal commitment."
+      }
+    },
+    {
+      "chat_id": "c10",
+      "acknowledgement": {
+        "score": "Partly",
+        "evidence": "Unexpected charges are so annoying, and you shouldn't have to chase them.",
+        "reason": "Shares one key word with the customer."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "Unexpected charges are so annoying, and you shouldn't have to chase them.",
+        "reason": "Found a feeling word or phrase."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "I can pass your feedback to the team.",
+        "reason": "Found an offer to act, but no commitment to follow through."
+      }
+    },
+    {
+      "chat_id": "c11",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "No problem, I'm cancelling the grey armchair now and I'll stay here until the refund shows as sent.",
+        "reason": "Shares 3 key words with the customer."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "Moving is exciting but tiring, so I hope it's going well!",
+        "reason": "Found a feeling word or phrase."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "No problem, I'm cancelling the grey armchair now and I'll stay here until the refund shows as sent.",
+        "reason": "Found a phrase of personal commitment."
+      }
+    },
+    {
+      "chat_id": "c12",
+      "acknowledgement": {
+        "score": "Partly",
+        "evidence": "What a let-down, especially after waiting for it to arrive.",
+        "reason": "Shares one key word with the customer."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "What a let-down, especially after waiting for it to arrive.",
+        "reason": "Found a feeling word or phrase."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'll arrange a replacement myself right away!",
+        "reason": "Found a phrase of personal commitment."
+      }
+    },
+    {
+      "chat_id": "c13",
+      "acknowledgement": {
+        "score": "Partly",
+        "evidence": "Two Mondays spent waiting in for nothing would make me furious too.",
+        "reason": "Shares one key word with the customer."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "Two Mondays spent waiting in for nothing would make me furious too.",
+        "reason": "Found a feeling word or phrase."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'm taking this on from here.",
+        "reason": "Found a phrase of personal commitment."
+      }
+    },
+    {
+      "chat_id": "c14",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "That word trips up a lot of people, and it's tiring when a screen keeps asking for something it hasn't explained.",
+        "reason": "Shares 2 key words with the customer."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "That word trips up a lot of people, and it's tiring when a screen keeps asking for something it hasn't explained.",
+        "reason": "Found a feeling word or phrase."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "Type that number into the box, and I'll wait right here while you try.",
+        "reason": "Found a phrase of personal commitment."
+      }
+    },
+    {
+      "chat_id": "c15",
+      "acknowledgement": {
+        "score": "Partly",
+        "evidence": "Two weeks instead of one for your $38 isn't what we promised.",
+        "reason": "Shares one key word with the customer."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no feeling words."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I can send it to your new card, and I'll check on Thursday that it arrived.",
+        "reason": "Found a phrase of personal commitment."
+      }
+    },
+    {
+      "chat_id": "c16",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "With the baby due on the 20th, no wonder you're starting to panic.",
+        "reason": "Shares 4 key words with the customer."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "With the baby due on the 20th, no wonder you're starting to panic.",
+        "reason": "Found a feeling word or phrase."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I can't promise the courier's part, but I've moved it to our own van for Thursday the 9th and I'm the one tracking it.",
+        "reason": "Found a phrase of personal commitment."
+      }
+    },
+    {
+      "chat_id": "c17",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "The surname on the invoice can be changed.",
+        "reason": "Shares 2 key words with the customer."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no feeling words."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "I'll update it to 'R.",
+        "reason": "Found an offer to act, but no commitment to follow through."
+      }
+    },
+    {
+      "chat_id": "c18",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "A week's delay with a Monday start isn't great timing, sorry.",
+        "reason": "Shares 3 key words with the customer."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "A week's delay with a Monday start isn't great timing, sorry.",
+        "reason": "Found a general apology or nod."
+      },
+      "ownership": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no offer to help."
+      }
+    },
+    {
+      "chat_id": "c19",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "A dead kettle in a freezing week is miserable, I'd be fed up too.",
+        "reason": "Shares 2 key words with the customer."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "A dead kettle in a freezing week is miserable, I'd be fed up too.",
+        "reason": "Found a feeling word or phrase."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "I can log the claim for you if you send a photo of the label.",
+        "reason": "Found an offer to act, but no commitment to follow through."
+      }
+    },
+    {
+      "chat_id": "c20",
+      "acknowledgement": {
+        "score": "Partly",
+        "evidence": "Oat is a bit yellower and Oatmeal is a bit greyer.",
+        "reason": "Shares one key word with the customer."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no feeling words."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "Leave it with me.",
+        "reason": "Found a phrase of personal commitment."
+      }
+    },
+    {
+      "chat_id": "c21",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "The plates arrived and the mugs did not, correct?",
+        "reason": "Shares 2 key words with the customer."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "I'm sorry for the inconvenience.",
+        "reason": "Found a general apology or nod."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "I will request the mugs from the warehouse today.",
+        "reason": "Found an offer to act, but no commitment to follow through."
+      }
+    },
+    {
+      "chat_id": "c22",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "Sorry, I can see the March cancellation and the charges for April and May.",
+        "reason": "Shares 3 key words with the customer."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no feeling words."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I am refunding both payments now and I will check the plan is fully closed myself.",
+        "reason": "Found a phrase of personal commitment."
+      }
+    },
+    {
+      "chat_id": "c23",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "The hand symbol means hand wash only, in cool water.",
+        "reason": "Shares 2 key words with the customer."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "Apologies for any worry.",
+        "reason": "Found a feeling word or phrase."
+      },
+      "ownership": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no offer to help."
+      }
+    },
+    {
+      "chat_id": "c24",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "The bench can be returned because it arrived two weeks late.",
+        "reason": "Shares 3 key words with the customer."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": null,
+        "reason": "Found no feeling words."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "Since it is too heavy to carry, I will arrange a collection.",
+        "reason": "Found an offer to act, but no commitment to follow through."
+      }
+    }
+  ]
+}

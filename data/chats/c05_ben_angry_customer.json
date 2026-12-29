@@ -1,0 +1,32 @@
+{
+  "chat_id": "c05",
+  "rep": "Ben",
+  "kind": "angry_customer",
+  "topic": "a third message about a missing table leg",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "This is the THIRD time I'm writing. My table came with three legs. THREE. Does anyone read these?"
+    },
+    {
+      "from": "rep",
+      "text": "I've read all three messages. You're missing one leg for the Alder table."
+    },
+    {
+      "from": "customer",
+      "text": "Yes! I've been eating dinner on the floor for two weeks!"
+    },
+    {
+      "from": "rep",
+      "text": "I'm sending the leg today by express, and I'll message you the tracking number myself before 5 pm."
+    },
+    {
+      "from": "customer",
+      "text": "Fine. It had better turn up."
+    },
+    {
+      "from": "rep",
+      "text": "I'll check on it tomorrow morning and write to you either way."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[project]
+name = "coaching-focus-demo"
+version = "0.1.0"
+description = "A demo that suggests which one skill to coach each customer-service rep on next, shows why, and checks an automatic scorer against a coach."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["jsonschema>=4.0", "pytest>=7.0"]
+
+[tool.pytest.ini_options]
+# Put src/ on the import path so the tests can `import recommend` directly.
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,19 @@
+{
+  "scorer": "Broken sample",
+  "scorer_type": "other",
+  "results": [
+    {
+      "chat_id": "c01",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "Two $64 payments for one set of curtains, I can see both of them here.",
+        "reason": "Repeats the customer's exact problem back and confirms it."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "being short the week rent is due is a horrible spot to be in",
+        "reason": "Names what the mistake has done to this customer's week."
+      }
+    }
+  ]
+}

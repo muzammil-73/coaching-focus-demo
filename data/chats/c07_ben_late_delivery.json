@@ -1,0 +1,32 @@
+{
+  "chat_id": "c07",
+  "rep": "Ben",
+  "kind": "late_delivery",
+  "topic": "a rug stuck in transit",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "My rug has said 'in transit' for nine days. I took a day off work to be home for it."
+    },
+    {
+      "from": "rep",
+      "text": "Sorry about that. Which address is it going to?"
+    },
+    {
+      "from": "customer",
+      "text": "Same as on the order. 14 Mill Lane. Did you see I took a day off for this?"
+    },
+    {
+      "from": "rep",
+      "text": "I see the address now. I'll call the courier and stay on it until I have a date for you."
+    },
+    {
+      "from": "customer",
+      "text": "Please do."
+    },
+    {
+      "from": "rep",
+      "text": "Got it: they can do Thursday after 4 pm. I've booked that for you, so no more days off."
+    }
+  ]
+}

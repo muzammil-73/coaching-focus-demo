@@ -1,0 +1,24 @@
+{
+  "chat_id": "c02",
+  "rep": "Amara",
+  "kind": "late_delivery",
+  "topic": "a birthday gift that had not arrived",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "My order was meant to come Tuesday. It's Friday and my dad's birthday is tomorrow."
+    },
+    {
+      "from": "rep",
+      "text": "So the parcel is three days late and the birthday is tomorrow. That must be really stressful when you planned ahead."
+    },
+    {
+      "from": "customer",
+      "text": "I did plan ahead! Is it going to make it?"
+    },
+    {
+      "from": "rep",
+      "text": "The tracking shows it at the regional depot. Deliveries from there are handled by the courier, so they would be the ones to ask."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "chat_id": "c22",
+  "rep": "Farid",
+  "kind": "cancellation",
+  "topic": "a plan cancelled but still billed",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "I cancelled my coffee plan in March and you've STILL taken $15 in April and May. I'm really fed up."
+    },
+    {
+      "from": "rep",
+      "text": "Sorry, I can see the March cancellation and the charges for April and May."
+    },
+    {
+      "from": "customer",
+      "text": "So it's your mistake?"
+    },
+    {
+      "from": "rep",
+      "text": "Yes, it's our mistake. I am refunding both payments now and I will check the plan is fully closed myself."
+    },
+    {
+      "from": "customer",
+      "text": "And June?"
+    },
+    {
+      "from": "rep",
+      "text": "You won't see a June charge. I'll look on the 1st to be certain, and email you."
+    }
+  ]
+}

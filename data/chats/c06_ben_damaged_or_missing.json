@@ -1,0 +1,32 @@
+{
+  "chat_id": "c06",
+  "rep": "Ben",
+  "kind": "damaged_or_missing",
+  "topic": "a lamp that arrived broken",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "The lamp arrived smashed. It was a present for my sister's new flat and I'm gutted."
+    },
+    {
+      "from": "rep",
+      "text": "Smashed on arrival, understood. I'll get a replacement out today."
+    },
+    {
+      "from": "customer",
+      "text": "She moves in on Saturday."
+    },
+    {
+      "from": "rep",
+      "text": "Saturday is doable. I'll pack a note for the courier and watch the delivery until it lands."
+    },
+    {
+      "from": "customer",
+      "text": "OK."
+    },
+    {
+      "from": "rep",
+      "text": "You'll hear from me on Friday with an update."
+    }
+  ]
+}

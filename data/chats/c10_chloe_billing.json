@@ -1,0 +1,32 @@
+{
+  "chat_id": "c10",
+  "rep": "Chloe",
+  "kind": "billing",
+  "topic": "a delivery fee that looked wrong",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "I was charged $12 delivery but your site said free over $75. My order was $80."
+    },
+    {
+      "from": "rep",
+      "text": "Unexpected charges are so annoying, and you shouldn't have to chase them. Was there anything wrong with the items?"
+    },
+    {
+      "from": "customer",
+      "text": "No, the items are fine. It's the delivery fee."
+    },
+    {
+      "from": "rep",
+      "text": "I completely get the frustration. I can pass your feedback to the team."
+    },
+    {
+      "from": "customer",
+      "text": "It isn't feedback, I want the $12 back."
+    },
+    {
+      "from": "rep",
+      "text": "Of course. I'll send this over to them for you now."
+    }
+  ]
+}

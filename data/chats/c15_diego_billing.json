@@ -1,0 +1,32 @@
+{
+  "chat_id": "c15",
+  "rep": "Diego",
+  "kind": "billing",
+  "topic": "a refund that had not shown up",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "You said my $38 refund would take a week. It's been two."
+    },
+    {
+      "from": "rep",
+      "text": "Two weeks instead of one for your $38 isn't what we promised. I'm looking into it now."
+    },
+    {
+      "from": "customer",
+      "text": "Thanks, I just want it done."
+    },
+    {
+      "from": "rep",
+      "text": "Found it: the refund was stuck because your card had expired. I can send it to your new card, and I'll check on Thursday that it arrived."
+    },
+    {
+      "from": "customer",
+      "text": "Yes, new card please."
+    },
+    {
+      "from": "rep",
+      "text": "Done. I'll write to you on Thursday, whether it has landed or not."
+    }
+  ]
+}

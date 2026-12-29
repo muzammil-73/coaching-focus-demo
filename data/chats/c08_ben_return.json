@@ -1,0 +1,32 @@
+{
+  "chat_id": "c08",
+  "rep": "Ben",
+  "kind": "return",
+  "topic": "returning a shelf in the wrong size",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "The shelf is 10 cm too wide for the alcove. I measured twice, so I feel pretty silly."
+    },
+    {
+      "from": "rep",
+      "text": "10 cm too wide, so you need the narrow version. I can swap it."
+    },
+    {
+      "from": "customer",
+      "text": "Is it a hassle? I've already taken it out of the box and it's enormous."
+    },
+    {
+      "from": "rep",
+      "text": "Not a hassle. I'll book a collection and they'll bring the narrow one on the same trip."
+    },
+    {
+      "from": "customer",
+      "text": "That's easier than I expected."
+    },
+    {
+      "from": "rep",
+      "text": "I'll keep an eye on the swap and message you once the new one is on the van."
+    }
+  ]
+}

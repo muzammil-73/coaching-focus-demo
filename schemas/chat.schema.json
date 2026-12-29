@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One customer-service chat",
+  "type": "object",
+  "required": ["chat_id", "rep", "kind", "topic", "messages"],
+  "additionalProperties": false,
+  "properties": {
+    "chat_id": { "type": "string", "pattern": "^c[0-9]{2,}$" },
+    "rep": { "type": "string", "minLength": 1 },
+    "kind": { "enum": ["billing", "late_delivery", "cancellation", "angry_customer", "confused_customer", "damaged_or_missing", "return"] },
+    "topic": { "type": "string", "minLength": 1, "description": "Finishes the sentence 'your chat about ...'." },
+    "messages": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["from", "text"],
+        "additionalProperties": false,
+        "properties": {
+          "from": { "enum": ["customer", "rep"] },
+          "text": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Coaching focus demo</title>
+<style>
+:root {
+  --ink: #1c2f3a; --quiet: #526570; --line: #c9d5d8; --wash: #e9f0f0; --paper: #ffffff;
+  --teal: #0d6470; --marker: #ffe36e; --brick: #a83a24;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--wash); color: var(--ink);
+  font: 1.0625rem/1.5 Seravek, "Gill Sans Nova", Ubuntu, Calibri, "DejaVu Sans", source-sans-pro, sans-serif; }
+.wrap { max-width: 70rem; margin: 0 auto; padding: 0 1.25rem; }
+h1, h2, h3, p, dl, dd, ul, ol, table, blockquote { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+h1 { font-size: 2rem; line-height: 1.15; font-weight: 600; }
+h2 { font-size: 1.75rem; line-height: 1.2; font-weight: 600; }
+h3 { font-size: 1.1875rem; line-height: 1.3; font-weight: 600; }
+button, select { font: inherit; color: inherit; }
+button, select, summary, label { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.quiet { color: var(--quiet); }
+.small { font-size: .9375rem; }
+mark { background: var(--marker); color: inherit; padding: .08em .15em; border-radius: .15em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+header.wrap { padding-top: 2rem; padding-bottom: 1.25rem; }
+header p { max-width: 68ch; margin-top: .5rem; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; border-bottom: 1px solid var(--line); }
+nav button { background: none; border: 0; border-bottom: 4px solid transparent; padding: .5rem 0; color: var(--quiet); }
+nav button[aria-current] { color: var(--ink); font-weight: 600; border-color: var(--teal); }
+.controls { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem 2rem; padding: 1.25rem 0; }
+.controls label.pick { display: grid; grid-template-columns: minmax(0, 1fr); gap: .25rem; max-width: 100%; min-width: 0; }
+select { padding: .45rem .6rem; border: 1px solid #8fa3a9; border-radius: .3rem; background: var(--paper); max-width: 100%; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+legend { padding: 0; margin-bottom: .25rem; }
+.switch { display: inline-flex; border: 1px solid #8fa3a9; border-radius: .3rem; background: var(--paper); overflow: hidden; }
+.switch label { padding: .45rem .9rem; }
+.switch label + label { border-left: 1px solid #8fa3a9; }
+.switch label:has(:checked) { background: var(--teal); color: #fff; }
+.switch label:has(:focus-visible) { outline: 3px solid var(--ink); outline-offset: -3px; }
+.switch input { position: absolute; opacity: 0; pointer-events: none; }
+main { padding-bottom: 4rem; }
+
+/* Next coaching step */
+.desk { display: grid; grid-template-columns: 16rem minmax(0, 1fr); align-items: start; }
+.reps button { display: block; width: 100%; text-align: left; background: none; border: 0; padding: .7rem 1rem; border-radius: .4rem 0 0 .4rem; }
+.reps button:hover { background: #dce7e8; }
+.reps button[aria-current] { background: var(--paper); }
+.reps strong { display: block; font-size: 1.1875rem; font-weight: 600; line-height: 1.25; }
+.reps .moved { color: var(--brick); }
+.sheet { background: var(--paper); padding: 1.75rem 2rem 2rem; border-radius: 0 .4rem .4rem .4rem; min-height: 30rem; }
+.sheet > * + * { margin-top: 1.5rem; }
+.sheet .reason { max-width: 65ch; margin-top: .6rem; }
+.moved-note { max-width: 65ch; color: var(--brick); margin-top: .6rem; }
+.starter { max-width: 65ch; border-left: 5px solid var(--teal); padding: .1rem 0 .1rem 1.1rem; }
+.starter p + p { margin-top: .25rem; }
+.starter blockquote { font-size: 1.1875rem; line-height: 1.45; }
+
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; }
+th, td { text-align: left; vertical-align: top; padding: .55rem 1.1rem .55rem 0; font-weight: 400; }
+thead th { color: var(--quiet); font-size: .9375rem; line-height: 1.3; vertical-align: bottom; }
+tbody tr { border-top: 1px solid var(--line); }
+tbody th { font-weight: 600; }
+.grid th, .grid td { padding-left: .5rem; }
+.grid tr.focus th span { background: var(--marker); padding: .08em .2em; border-radius: .15em; }
+
+.score { display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; vertical-align: top; }
+.dot { width: .9rem; height: .9rem; flex: none; border-radius: 50%; border: 2px solid var(--teal); }
+.dot.d { background: var(--teal); }
+.dot.p { background: linear-gradient(90deg, var(--teal) 50%, transparent 50%); }
+.dot.n { border-color: var(--brick); }
+
+.lines > li { padding: 1rem 0; border-top: 1px solid var(--line); }
+.lines .top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; }
+.lines .quote { margin-top: .35rem; max-width: 68ch; }
+.lines .why, .lines .close { max-width: 68ch; }
+.close { margin-top: .35rem; }
+.lines h3 + p { margin-top: .2rem; }
+details { margin-top: .5rem; }
+summary { color: var(--teal); text-decoration: underline; text-underline-offset: .2em; width: fit-content; }
+.chat { margin-top: .6rem; max-width: 68ch; display: grid; gap: .5rem; }
+.chat li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); }
+.chat span { color: var(--quiet); }
+
+/* Calibration */
+.panel { background: var(--paper); border-radius: .4rem; padding: 1.75rem 2rem 2rem; }
+.panel > section + section { margin-top: 2.75rem; }
+.panel h2 + p, .panel h3 + p { max-width: 68ch; margin-top: .5rem; }
+.panel .scroll { margin-top: 1rem; }
+.changed td, .changed th { color: var(--brick); }
+.bar { position: relative; width: 13rem; height: 1.1rem; background: #dde6e8; margin-top: .3rem; }
+.bar i { position: absolute; inset: 0 auto 0 0; background: var(--teal); }
+.bar b { position: absolute; top: -.3rem; bottom: -.3rem; width: 3px; background: var(--ink); box-shadow: 0 0 0 1px #fff; }
+.num { font-variant-numeric: tabular-nums; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem 2rem; margin-top: .6rem; }
+.pair p { max-width: 45ch; }
+.judge { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; margin-top: .8rem; }
+.judge legend { float: left; margin: 0; }
+.tally { position: sticky; top: 0; background: var(--paper); padding: .7rem 0; z-index: 1; border-bottom: 1px solid var(--line); margin-top: .6rem; }
+.controls.inline { padding: .75rem 0 0; }
+
+/* The skills */
+.skill dl { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: .35rem 1rem; margin-top: .7rem; max-width: 60rem; }
+.skill dt { color: var(--quiet); }
+.rules { list-style: decimal; padding-left: 1.3rem; max-width: 66ch; margin-top: .6rem; }
+.rules li + li { margin-top: .35rem; }
+
+@media (max-width: 50rem) {
+  .desk { grid-template-columns: minmax(0, 1fr); }
+  .reps { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: .75rem; gap: .25rem; }
+  .reps button { border-radius: .4rem; height: 100%; padding: .55rem .75rem; }
+  .sheet, .panel { padding: 1.25rem; border-radius: .4rem; }
+  .pair { grid-template-columns: minmax(0, 1fr); }
+  .skill dl { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .skill dd { margin-bottom: .6rem; }
+  h1 { font-size: 1.625rem; } h2 { font-size: 1.4375rem; }
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>What should each rep work on next?</h1>
+  <p>Pick one skill per rep, see the lines behind it, and check whether an automatic scorer would have told you the same thing.</p>
+  <p class="quiet small">Everything here is made up: the company, the chats, the reps and the coach's scores. The built-in scorer is a simple set of rules, not an AI.</p>
+</header>
+<div class="wrap">
+  <nav id="nav" aria-label="Views"></nav>
+  <div id="controls" class="controls"></div>
+  <main id="main"><noscript>This page needs JavaScript to show the demo. It does not use the network.</noscript></main>
+</div>
+<script type="application/json" id="data">__DEMO_DATA__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const R = D.rubric.skills;
+const VIEWS = { step: "Next coaching step", trust: "Can you trust the scorer?", skills: "What the scores mean" };
+const JUDGEMENTS = ["scorer right", "coach right", "rubric unclear"];
+const state = { view: "step", source: "coach", scorer: 0, rep: 0, skill: "all" };
+const marks = {};  // the coach's judgements: kept in this variable only, never stored or sent
+const chatById = Object.fromEntries(D.chats.map(c => [c.chat_id, c]));
+
+// Builds an element. Text always goes in as text, never as HTML.
+function el(tag, props, ...children) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (v === null || v === undefined || v === false) continue;
+    if (k.startsWith("on")) node.addEventListener(k.slice(2), v);
+    else node.setAttribute(k, v === true ? "" : v);
+  }
+  node.append(...children.flat(Infinity).filter(c => c !== null && c !== undefined && c !== false && c !== ""));
+  return node;
+}
+const name = s => R[s].name;
+const scorer = () => D.scorers[state.scorer];
+const stepName = r => r.kind === "coach" ? name(r.skill)
+  : r.kind === "maintain" ? "Maintain strengths" : "Not enough chats";
+const stepText = r => r.kind === "maintain" ? `Maintain strengths (stretch: ${name(r.skill)})` : stepName(r);
+const score = level => el("span", { class: "score" },
+  el("span", { class: "dot " + level[0].toLowerCase(), "aria-hidden": "true" }), level);
+const quote = line => line ? el("mark", null, line) : el("span", { class: "quiet" }, "No matching line found in this chat");
+
+function transcript(chatId, line) {
+  const items = chatById[chatId].messages.map(m => {
+    const at = line && m.from === "rep" ? m.text.indexOf(line) : -1;
+    const text = at < 0 ? [m.text] : [m.text.slice(0, at), el("mark", null, line), m.text.slice(at + line.length)];
+    return el("li", null, el("span", null, m.from === "rep" ? chatById[chatId].rep : "Customer"), el("div", null, text));
+  });
+  return el("details", null, el("summary", null, "Read the whole chat"), el("ol", { class: "chat" }, items));
+}
+const closeCall = s => s && s.close_call
+  ? el("p", { class: "close small" }, el("strong", null, "Close call. "), s.close_call) : null;
+
+function scorerPicker() {
+  return el("label", { class: "pick" }, el("span", null, "Scorer to compare"),
+    el("select", { id: "scorer-picker", onchange: e => { state.scorer = +e.target.value; draw(); } },
+      D.scorers.map((s, i) => el("option", { value: i, selected: i === state.scorer }, s.name))));
+}
+function sourceSwitch() {
+  const option = (value, text) => el("label", null,
+    el("input", { type: "radio", name: "source", value, checked: state.source === value,
+      onchange: () => { state.source = value; draw(); } }), text);
+  return el("fieldset", null, el("legend", null, "Use the scores from"),
+    el("div", { class: "switch" }, option("coach", "Sample coach"), option("scorer", "Scorer")));
+}
+
+// ---- View 1: next coaching step ----
+function drawStep() {
+  const source = state.source === "coach" ? D.coach : scorer();
+  const compare = state.source === "scorer" ? scorer().calibration.steps : null;
+  const recs = source.recommendations;
+  const list = el("ul", { class: "reps", "aria-label": "Reps" }, recs.map((r, i) =>
+    el("li", null, el("button", { type: "button", "data-rep": r.rep, "aria-current": i === state.rep && "true",
+        onclick: () => { state.rep = i; draw(); } },
+      el("strong", null, r.rep), el("span", null, stepName(r)),
+      compare && compare[i].status !== "same" && el("span", { class: "moved small" }, ` (coach: ${stepName(compare[i].coach)})`)))));
+  return [el("div", { class: "desk" }, list, repSheet(recs[state.rep], source, compare && compare[state.rep]))];
+}
+function repSheet(r, source, compared) {
+  const title = r.kind === "coach" ? `Coach ${r.rep} on ${name(r.skill)} next`
+    : r.kind === "maintain" ? `${r.rep}: maintain strengths` : `${r.rep}: no recommendation yet`;
+  let note = null;
+  if (compared && compared.status === "same") note = el("p", { class: "reason quiet" }, "The coach's scores lead to the same step.");
+  if (compared && compared.status !== "same") note = el("p", { class: "moved-note" },
+    `The coach's scores lead somewhere else: ${stepText(compared.coach)}.`);
+  const chats = D.chats.filter(c => c.rep === r.rep);
+  const table = el("div", { class: "scroll", tabindex: "0", role: "region", "aria-label": `${r.rep}'s scores` },
+    el("table", { class: "grid" },
+      el("thead", null, el("tr", null, el("td"), chats.map(c => el("th", { scope: "col" }, sentence(c.topic))))),
+      el("tbody", null, D.skills.map(s => el("tr", { class: r.skill === s && "focus" },
+        el("th", { scope: "row" }, el("span", null, name(s))),
+        chats.map(c => el("td", null, source.scores[c.chat_id]
+          ? score(source.scores[c.chat_id][s].score) : el("span", { class: "quiet" }, "Not scored"))))))));
+  const starter = r.starter && el("section", { class: "starter" },
+    el("h3", null, "A way to start the conversation"), el("blockquote", { id: "starter" }, r.starter));
+  const evidence = r.evidence.length > 0 && el("section", null,
+    el("h3", null, r.kind === "maintain" ? `${name(r.skill)} lines, weakest first` : `The ${name(r.skill)} lines behind this`),
+    el("ul", { class: "lines", style: "margin-top:.6rem" }, r.evidence.map(e => el("li", null,
+      el("div", { class: "top" }, el("span", null, sentence(e.topic)), score(e.score)),
+      el("p", { class: "quote" }, quote(e.evidence)),
+      el("p", { class: "why quiet" }, e.reason), closeCall(e), transcript(e.chat_id, e.evidence)))));
+  return el("article", { class: "sheet", id: "sheet" },
+    el("div", null, el("h2", null, title), el("p", { class: "reason", id: "reason" }, r.reason), note), starter, table, evidence);
+}
+const sentence = t => t[0].toUpperCase() + t.slice(1);
+
+// ---- View 2: calibration ----
+function drawTrust() {
+  const s = scorer(), c = s.calibration, total = c.steps.length;
+  const headline = c.changed === 0 ? `This scorer would not change any rep's next step`
+    : `This scorer would change the next step for ${c.changed} of ${total} reps`;
+  const steps = el("section", null, el("h2", { id: "changed" }, headline),
+    el("p", null, s.note),
+    c.no_answer > 0 && el("p", null, `For ${c.no_answer} of ${total} reps it left too few scored chats to give any answer.`),
+    el("div", { class: "scroll", tabindex: "0", role: "region", "aria-label": "Next step by rep" }, el("table", null,
+      el("thead", null, el("tr", null, ["Rep", "With the coach's scores", "With this scorer", "Result"].map(t => el("th", { scope: "col" }, t)))),
+      el("tbody", null, c.steps.map(x => el("tr", { class: x.status !== "same" && "changed" },
+        el("th", { scope: "row" }, x.rep), el("td", null, stepText(x.coach)), el("td", null, stepText(x.scorer)),
+        el("td", null, { same: "Same", changed: "Different", no_answer: "No answer" }[x.status] +
+          (x.skipped > 0 ? ` (${x.skipped} of the rep's chats not scored)` : ""))))))));
+
+  const pct = (n, of) => of ? Math.round(100 * n / of) : 0;
+  const agreement = el("section", null, el("h2", null, "How often it agrees with the coach"),
+    el("p", null, `Based on ${c.compared} of ${c.chats} chats. The dark line on each bar shows what you would get by giving every chat the coach's most common score. A scorer that does not pass the line has not shown it can tell chats apart.`),
+    el("div", { class: "scroll", tabindex: "0", role: "region", "aria-label": "Agreement by skill" }, el("table", { id: "agreement" },
+      el("thead", null, el("tr", null, ["Skill", "Same score as the coach", "Too generous", "Too strict", "Complete opposite", "In short"].map(t => el("th", { scope: "col" }, t)))),
+      el("tbody", null, D.skills.map(k => { const m = c.skills[k]; return el("tr", null,
+        el("th", { scope: "row" }, name(k)),
+        el("td", { class: "num" }, `${m.agreed} of ${m.compared} (${pct(m.agreed, m.compared)}%)`,
+          el("div", { class: "bar", role: "img", "aria-label": `${pct(m.agreed, m.compared)}% agreement; always giving one score would get ${pct(m.baseline, m.compared)}%` },
+            el("i", { style: `width:${pct(m.agreed, m.compared)}%` }), el("b", { style: `left:calc(${pct(m.baseline, m.compared)}% - 1px)` }))),
+        el("td", { class: "num" }, String(m.higher)), el("td", { class: "num" }, String(m.lower)),
+        el("td", { class: "num" }, String(m.opposite)), el("td", null, m.reading)); })))),
+    el("p", { class: "quiet small", style: "margin-top:.75rem" }, "“Complete opposite” means one said Demonstrated and the other said Not observed. These are counted in the generous or strict column too."));
+
+  const shown = c.disagreements.filter(d => state.skill === "all" || d.skill === state.skill);
+  const tally = el("p", { class: "tally", id: "tally", "aria-live": "polite" });
+  const key = d => [state.scorer, d.chat_id, d.skill].join("|");
+  const retally = () => {
+    const given = c.disagreements.map(d => marks[key(d)]).filter(Boolean);
+    tally.textContent = given.length === 0 ? `None of ${c.disagreements.length} marked yet.`
+      : `Marked ${given.length} of ${c.disagreements.length}: ` + JUDGEMENTS.map(j => `${j} ${given.filter(g => g === j).length}`).join(", ") + ".";
+  };
+  retally();
+  const side = (who, x) => el("div", null, el("p", null, el("strong", null, who + " "), score(x.score)),
+    el("p", null, quote(x.evidence)), el("p", { class: "quiet small" }, x.reason));
+  const rows = shown.map((d, i) => el("li", null,
+    el("h3", null, `${name(d.skill)}: ${d.rep}, ${d.topic}`),
+    el("div", { class: "pair" }, side("Coach", d.coach), side("Scorer", d.scorer)),
+    closeCall(d.coach), transcript(d.chat_id, d.coach.evidence),
+    el("fieldset", { class: "judge" }, el("legend", null, "Your call:"), JUDGEMENTS.map(j => el("label", null,
+      el("input", { type: "radio", name: "judge" + i, value: j, checked: marks[key(d)] === j,
+        onchange: () => { marks[key(d)] = j; retally(); } }), " " + j)))));
+  const list = el("section", null, el("h2", null, "Where they disagree"),
+    el("p", null, "Read each one and say who was right. If neither is clearly wrong, the rubric may need clearer wording. Your marks stay on this page and disappear when you close or reload it."),
+    c.disagreements.length > 0 && el("div", { class: "controls inline" }, el("label", { class: "pick" }, el("span", null, "Show"),
+      el("select", { id: "filter", onchange: e => { state.skill = e.target.value; draw(); document.getElementById("filter").focus(); } },
+        el("option", { value: "all", selected: state.skill === "all" }, `All skills (${c.disagreements.length})`),
+        D.skills.map(k => el("option", { value: k, selected: state.skill === k },
+          `${name(k)} (${c.disagreements.filter(d => d.skill === k).length})`))))),
+    c.disagreements.length > 0 ? tally : el("p", null, "No disagreements on the chats both of them scored."),
+    el("ul", { class: "lines", id: "disagreements" }, rows));
+  return [el("div", { class: "panel" }, steps, agreement, list)];
+}
+
+// ---- View 3: what the scores mean ----
+function drawSkills() {
+  const order = D.rubric.tie_break_order.map(name).join(", ");
+  return [el("div", { class: "panel" },
+    el("section", null, el("h2", null, "Three skills, three scores"),
+      el("p", null, `The scale is a set of ${D.rubric.scale_label}: a starting point to argue with, not an official standard.`)),
+    D.skills.map(s => el("section", { class: "skill" }, el("h3", null, name(s)), el("p", null, R[s].question),
+      el("dl", null, [["What it means", R[s].meaning], ["What is not enough", R[s].not_enough], ["Example", quote(R[s].example)],
+        ...D.levels.map(l => [score(l), R[s].anchors[l]])].map(([a, b]) => [el("dt", null, a), el("dd", null, b)])))),
+    el("section", null, el("h2", null, "Telling empathy and ownership apart"),
+      el("p", null, "Empathy is about the customer's experience. Ownership is about the rep's commitment. A line can show one, both or neither."),
+      el("div", { class: "scroll", tabindex: "0", role: "region", "aria-label": "Empathy and ownership examples" }, el("table", null,
+        el("thead", null, el("tr", null, ["Line", "Empathy", "Ownership", "Why"].map(t => el("th", { scope: "col" }, t)))),
+        el("tbody", null, D.rubric.telling_them_apart.map(x => el("tr", null, el("td", null, x.line), el("td", null, x.empathy),
+          el("td", null, x.ownership), el("td", null, x.why))))))),
+    el("section", null, el("h2", null, "How the next step is chosen"), el("ol", { class: "rules" },
+      el("li", null, `With fewer than ${D.min_chats} scored chats there is no recommendation. That is too little to see a pattern.`),
+      el("li", null, "A skill is strong if it was never Not observed and was Demonstrated in at least 3 of every 4 chats. If all three are strong, the step is to maintain strengths, with the weakest offered as a stretch."),
+      el("li", null, "Otherwise the skill with the biggest gap comes first. Each Not observed adds 2 to the gap and each Partly adds 1."),
+      el("li", null, `If two gaps are equal, the skill that was Not observed more often goes first. If that is equal too, the fixed order decides: ${order}.`))))];
+}
+
+function draw() {
+  const focused = document.activeElement && (document.activeElement.dataset.rep || document.activeElement.id || document.activeElement.value);
+  document.getElementById("nav").replaceChildren(...Object.entries(VIEWS).map(([k, text]) =>
+    el("button", { type: "button", id: "view-" + k, "aria-current": state.view === k && "page",
+      onclick: () => { state.view = k; draw(); } }, text)));
+  document.getElementById("controls").replaceChildren(...{
+    step: [sourceSwitch(), state.source === "scorer" && scorerPicker()].filter(Boolean), trust: [scorerPicker()], skills: [] }[state.view]);
+  document.getElementById("main").replaceChildren(...{ step: drawStep, trust: drawTrust, skills: drawSkills }[state.view]());
+  // Redrawing replaces the control that was just used, so give keyboard users their place back
+  if (focused) {
+    const again = [...document.querySelectorAll("button, select, input")].find(n => n.dataset.rep === focused || n.id === focused || n.value === focused);
+    if (again) again.focus({ preventScroll: true });
+  }
+}
+draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "chat_id": "c24",
+  "rep": "Farid",
+  "kind": "return",
+  "topic": "a garden bench that came too late",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "The bench came two weeks late, after the garden party it was for. I'd like to send it back."
+    },
+    {
+      "from": "rep",
+      "text": "Sorry. The bench can be returned because it arrived two weeks late."
+    },
+    {
+      "from": "customer",
+      "text": "It's very heavy. I can't carry it anywhere."
+    },
+    {
+      "from": "rep",
+      "text": "Since it is too heavy to carry, I will arrange a collection. The courier will contact you with a time."
+    },
+    {
+      "from": "customer",
+      "text": "And the refund?"
+    },
+    {
+      "from": "rep",
+      "text": "It is issued after the bench is checked at the warehouse, normally within a week."
+    }
+  ]
+}

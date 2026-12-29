@@ -1,0 +1,32 @@
+{
+  "chat_id": "c09",
+  "rep": "Chloe",
+  "kind": "confused_customer",
+  "topic": "unclear assembly steps",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "Step 4 of the bed instructions shows a bolt I don't have. Is it the long one or the short one?"
+    },
+    {
+      "from": "rep",
+      "text": "Hi there! Assembling a bed can be such a puzzle, can't it? You'll find our full guide on the website."
+    },
+    {
+      "from": "customer",
+      "text": "I have the guide. I'm asking which bolt step 4 means."
+    },
+    {
+      "from": "rep",
+      "text": "I'm happy to help you get this bed built today! Have you watched the assembly video?"
+    },
+    {
+      "from": "customer",
+      "text": "No, I just need to know long or short."
+    },
+    {
+      "from": "rep",
+      "text": "Let me stay with you until it's standing. The video covers every step!"
+    }
+  ]
+}

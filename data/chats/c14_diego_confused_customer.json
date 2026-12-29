@@ -1,0 +1,32 @@
+{
+  "chat_id": "c14",
+  "rep": "Diego",
+  "kind": "confused_customer",
+  "topic": "setting up an online account",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "I'm 78 and not good with computers. It keeps asking me for a 'verification' and I don't know what that is."
+    },
+    {
+      "from": "rep",
+      "text": "That word trips up a lot of people, and it's tiring when a screen keeps asking for something it hasn't explained. It just means a six-digit number we email you."
+    },
+    {
+      "from": "customer",
+      "text": "Oh, an email! I think I have one with a number."
+    },
+    {
+      "from": "rep",
+      "text": "That's the one. Type that number into the box, and I'll wait right here while you try."
+    },
+    {
+      "from": "customer",
+      "text": "It let me in!"
+    },
+    {
+      "from": "rep",
+      "text": "Brilliant, you're in. I'll stay on a little longer in case the next page asks for anything odd."
+    }
+  ]
+}

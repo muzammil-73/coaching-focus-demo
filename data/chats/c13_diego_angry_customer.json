@@ -1,0 +1,32 @@
+{
+  "chat_id": "c13",
+  "rep": "Diego",
+  "kind": "angry_customer",
+  "topic": "a sofa delivery missed twice",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "Two missed deliveries! I've sat at home two whole Mondays for a sofa that never came. Absolute joke."
+    },
+    {
+      "from": "rep",
+      "text": "Two Mondays spent waiting in for nothing would make me furious too. I'm taking this on from here."
+    },
+    {
+      "from": "customer",
+      "text": "I've heard that before."
+    },
+    {
+      "from": "rep",
+      "text": "Fair, you have no reason to take my word for it yet. I've got the driver's manager on the line now, and I won't close this chat until we have a slot."
+    },
+    {
+      "from": "customer",
+      "text": "OK... it can't be a Monday again."
+    },
+    {
+      "from": "rep",
+      "text": "Not a Monday, noted. Wednesday 9 to 11 is booked, and I'll ring you myself that morning when the van sets off."
+    }
+  ]
+}

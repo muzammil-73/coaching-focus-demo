@@ -1,0 +1,32 @@
+{
+  "chat_id": "c17",
+  "rep": "Elif",
+  "kind": "billing",
+  "topic": "an invoice with the wrong name",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "The invoice has my old surname on it. I got divorced last year and I'd rather not see it every time."
+    },
+    {
+      "from": "rep",
+      "text": "The surname on the invoice can be changed. What should it say?"
+    },
+    {
+      "from": "customer",
+      "text": "Just 'R. Okafor' please."
+    },
+    {
+      "from": "rep",
+      "text": "Thanks. I'll update it to 'R. Okafor' on this invoice."
+    },
+    {
+      "from": "customer",
+      "text": "And future ones?"
+    },
+    {
+      "from": "rep",
+      "text": "Future invoices use the name in your account settings, which you can edit there."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "chat_id": "c23",
+  "rep": "Farid",
+  "kind": "confused_customer",
+  "topic": "how to wash a wool blanket",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "The label on my wool blanket has a symbol with a hand and a bucket. And is it OK in the dryer? I'm terrified of shrinking it, it was a gift from my gran."
+    },
+    {
+      "from": "rep",
+      "text": "The hand symbol means hand wash only, in cool water."
+    },
+    {
+      "from": "customer",
+      "text": "And the dryer?"
+    },
+    {
+      "from": "rep",
+      "text": "Apologies for any worry. Care information is printed on the label and on our care page."
+    }
+  ]
+}

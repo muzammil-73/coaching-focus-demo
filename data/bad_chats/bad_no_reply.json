@@ -1,0 +1,16 @@
+{
+  "chat_id": "c90",
+  "rep": "Broken",
+  "kind": "billing",
+  "topic": "a broken sample",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "Hello?"
+    },
+    {
+      "from": "customer",
+      "text": "Anyone there?"
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "scorer": "Sample coach",
+  "scorer_type": "human",
+  "note": "Fictional reference scores using provisional sample anchors. Written for this demo, not by a real coaching team.",
+  "results": [
+    {
+      "chat_id": "c01",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "Two $64 payments for one set of curtains, I can see both of them here.",
+        "reason": "Repeats the customer's exact problem back and confirms it."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "being short the week rent is due is a horrible spot to be in",
+        "reason": "Names what the mistake has done to this customer's week."
+      },
+      "ownership": {
+        "score": "Not observed",
+        "evidence": "Duplicate payments go to the billing team. The form is on the Payments page",
+        "reason": "Describes a process and leaves the customer to do it, with no offer to help."
+      }
+    },
+    {
+      "chat_id": "c02",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "So the parcel is three days late and the birthday is tomorrow.",
+        "reason": "Picks up both facts that matter: how late it is and the deadline."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "That must be really stressful when you planned ahead.",
+        "reason": "Recognizes the stress and the effort the customer had made."
+      },
+      "ownership": {
+        "score": "Not observed",
+        "evidence": "Deliveries from there are handled by the courier, so they would be the ones to ask.",
+        "reason": "Sends the customer to someone else instead of offering to chase it."
+      }
+    },
+    {
+      "chat_id": "c03",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "You're new here and the code still says 'not eligible', so let's look at why.",
+        "reason": "Answers the exact contradiction the customer raised."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "Sorry for the confusion.",
+        "reason": "Mentions the confusion in general terms but not how lost the customer felt."
+      },
+      "ownership": {
+        "score": "Not observed",
+        "evidence": "The code can be entered again at checkout.",
+        "reason": "States the next step only, with no offer to check it or stay with the customer."
+      }
+    },
+    {
+      "chat_id": "c04",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "of course you want to trim the bills",
+        "reason": "Shows the reason for cancelling was heard, and does not argue with it."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "losing a job is a lot to deal with",
+        "reason": "Speaks directly to what the customer is going through."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "the candle plan is cancelled as of today and you won't be charged again",
+        "reason": "The job is done, but the wording never shows the rep taking it on.",
+        "close_call": "Another coach could say Demonstrated: quietly finishing the job so the customer has nothing left to do is ownership in action."
+      }
+    },
+    {
+      "chat_id": "c05",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "I've read all three messages. You're missing one leg for the Alder table.",
+        "reason": "Answers the question that was asked and states the problem correctly."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": "I'm sending the leg today by express",
+        "reason": "Moves straight to the fix and passes over two weeks of dinners on the floor."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'll check on it tomorrow morning and write to you either way.",
+        "reason": "Promises to follow it through, whatever the outcome."
+      }
+    },
+    {
+      "chat_id": "c06",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "Smashed on arrival, understood.",
+        "reason": "Short, but it reflects the problem and moves on it."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": "Smashed on arrival, understood.",
+        "reason": "The customer said they were gutted, and the reply does not mention it."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'll pack a note for the courier and watch the delivery until it lands.",
+        "reason": "Takes the delivery on personally until it is finished."
+      }
+    },
+    {
+      "chat_id": "c07",
+      "acknowledgement": {
+        "score": "Partly",
+        "evidence": "I see the address now.",
+        "reason": "Picks up the address but skips the direct question about the day off."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "so no more days off",
+        "reason": "Nods to the lost day at the very end, without saying what it cost the customer."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'll call the courier and stay on it until I have a date for you.",
+        "reason": "Commits to staying with the problem, then does it."
+      }
+    },
+    {
+      "chat_id": "c08",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "10 cm too wide, so you need the narrow version.",
+        "reason": "Uses the customer's measurement to get to the right product."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": "Not a hassle.",
+        "reason": "Answers the practical worry but says nothing to a customer who feels silly.",
+        "close_call": "Another coach could say Partly: 'Not a hassle' is a small reassurance to someone who is embarrassed."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'll keep an eye on the swap and message you once the new one is on the van.",
+        "reason": "Stays responsible for the swap after the chat ends."
+      }
+    },
+    {
+      "chat_id": "c09",
+      "acknowledgement": {
+        "score": "Not observed",
+        "evidence": "Have you watched the assembly video?",
+        "reason": "The customer asked long or short three times and never got an answer."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "Assembling a bed can be such a puzzle, can't it?",
+        "reason": "Friendly and roughly on target, but it is about beds in general, not this customer."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "Let me stay with you until it's standing.",
+        "reason": "Says it will stay with the customer, but never answers the bolt question and points to the video twice.",
+        "close_call": "Another coach could say Demonstrated: the wording is a clear first-person commitment."
+      }
+    },
+    {
+      "chat_id": "c10",
+      "acknowledgement": {
+        "score": "Not observed",
+        "evidence": "Was there anything wrong with the items?",
+        "reason": "Asks about something the customer never raised, then treats a refund request as feedback."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "Unexpected charges are so annoying, and you shouldn't have to chase them.",
+        "reason": "Recognizes both the annoyance and the effort of having to ask."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "I'll send this over to them for you now.",
+        "reason": "Offers to pass it on, but not to see that the refund happens."
+      }
+    },
+    {
+      "chat_id": "c11",
+      "acknowledgement": {
+        "score": "Partly",
+        "evidence": "No problem, I'm cancelling the grey armchair now",
+        "reason": "Gets there, but only after the customer has asked three times."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "Moving is exciting but tiring, so I hope it's going well!",
+        "reason": "A general remark about moving, followed straight away by a discount offer; it never names the trouble of the chair not fitting.",
+        "close_call": "Another coach could say Demonstrated: it notices that the customer is in the middle of a tiring move."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'll stay here until the refund shows as sent",
+        "reason": "Commits to seeing the refund through."
+      }
+    },
+    {
+      "chat_id": "c12",
+      "acknowledgement": {
+        "score": "Not observed",
+        "evidence": "The replacement will be with you by Monday.",
+        "reason": "The customer asked for a refund three times and is still being sent a mirror."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "What a let-down, especially after waiting for it to arrive.",
+        "reason": "Recognizes the disappointment and the wait behind it."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'll personally see this through",
+        "reason": "Takes it on personally, even though it is the wrong fix."
+      }
+    },
+    {
+      "chat_id": "c13",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "Not a Monday, noted.",
+        "reason": "Responds to each thing the customer says, including the doubt and the Monday limit."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "Two Mondays spent waiting in for nothing would make me furious too.",
+        "reason": "Names the lost time and treats the anger as reasonable."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I won't close this chat until we have a slot",
+        "reason": "Commits to a result, not only to a process."
+      }
+    },
+    {
+      "chat_id": "c14",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "It just means a six-digit number we email you.",
+        "reason": "Explains the exact word the customer was stuck on."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "it's tiring when a screen keeps asking for something it hasn't explained",
+        "reason": "Recognizes the strain and puts the blame on the screen, not the customer."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'll wait right here while you try",
+        "reason": "Stays with the customer through the step."
+      }
+    },
+    {
+      "chat_id": "c15",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "Two weeks instead of one for your $38",
+        "reason": "Reflects the amount and the delay accurately."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "isn't what we promised",
+        "reason": "Admits the broken promise but does not recognize the wait from the customer's side."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'll write to you on Thursday, whether it has landed or not.",
+        "reason": "Gives a date and promises to follow up either way."
+      }
+    },
+    {
+      "chat_id": "c16",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "I can't promise the courier's part, but I've moved it to our own van for Thursday the 9th",
+        "reason": "Gives an honest, direct answer to a direct question."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "no wonder you're starting to panic",
+        "reason": "Treats the panic as understandable and ties it to the due date."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'm the one tracking it",
+        "reason": "Makes it clear who is responsible from here."
+      }
+    },
+    {
+      "chat_id": "c17",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "The surname on the invoice can be changed. What should it say?",
+        "reason": "Goes straight to the thing the customer wants changed."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": "The surname on the invoice can be changed.",
+        "reason": "Passes over the divorce and why the old name is unwelcome."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "I'll update it to 'R. Okafor' on this invoice.",
+        "reason": "Fixes this invoice, then hands the rest back to the customer."
+      }
+    },
+    {
+      "chat_id": "c18",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "A week's delay with a Monday start",
+        "reason": "Connects the delay to the date that matters."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "isn't great timing, sorry",
+        "reason": "Sees the inconvenience but plays it down."
+      },
+      "ownership": {
+        "score": "Not observed",
+        "evidence": "The courier will send a text on the day.",
+        "reason": "The customer asks for help and gets the schedule again, with no offer to look for an answer."
+      }
+    },
+    {
+      "chat_id": "c19",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "Yes, it's under warranty.",
+        "reason": "Answers the question directly."
+      },
+      "empathy": {
+        "score": "Demonstrated",
+        "evidence": "A dead kettle in a freezing week is miserable, I'd be fed up too.",
+        "reason": "Catches the sarcasm and responds to the feeling behind it."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "I can log the claim for you if you send a photo of the label.",
+        "reason": "Offers one piece of help, then the claim becomes another team's job."
+      }
+    },
+    {
+      "chat_id": "c20",
+      "acknowledgement": {
+        "score": "Partly",
+        "evidence": "Oat is a bit yellower and Oatmeal is a bit greyer.",
+        "reason": "Answers the first question but misses the real one until the customer repeats it."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "Ah, paint mix-ups happen to everyone!",
+        "reason": "Kindly meant, but it brushes past someone who is close to tears."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "Leave it with me.",
+        "reason": "Takes the problem off the customer's hands and says what will happen when."
+      }
+    },
+    {
+      "chat_id": "c21",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "The plates arrived and the mugs did not, correct?",
+        "reason": "Checks the facts back with the customer."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "I'm sorry for the inconvenience.",
+        "reason": "A general apology that could fit any chat; the lunch is not mentioned."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "I will request the mugs from the warehouse today.",
+        "reason": "Takes one action but leaves Sunday to chance."
+      }
+    },
+    {
+      "chat_id": "c22",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "I can see the March cancellation and the charges for April and May",
+        "reason": "Confirms every fact the customer gave."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": "Sorry, I can see the March cancellation",
+        "reason": "One word of apology, and nothing about being fed up."
+      },
+      "ownership": {
+        "score": "Demonstrated",
+        "evidence": "I'll look on the 1st to be certain, and email you.",
+        "reason": "Promises a check on a date and a message afterwards."
+      }
+    },
+    {
+      "chat_id": "c23",
+      "acknowledgement": {
+        "score": "Partly",
+        "evidence": "The hand symbol means hand wash only, in cool water.",
+        "reason": "Explains the symbol but never answers the dryer question, even when asked twice."
+      },
+      "empathy": {
+        "score": "Partly",
+        "evidence": "Apologies for any worry.",
+        "reason": "Notices the worry in passing, but not the gift or the fear of ruining it."
+      },
+      "ownership": {
+        "score": "Not observed",
+        "evidence": "Care information is printed on the label and on our care page.",
+        "reason": "Points the customer back to the label they were already asking about."
+      }
+    },
+    {
+      "chat_id": "c24",
+      "acknowledgement": {
+        "score": "Demonstrated",
+        "evidence": "Since it is too heavy to carry, I will arrange a collection.",
+        "reason": "Responds to the new problem and changes the plan to fit it."
+      },
+      "empathy": {
+        "score": "Not observed",
+        "evidence": "Sorry. The bench can be returned because it arrived two weeks late.",
+        "reason": "The missed garden party is never mentioned."
+      },
+      "ownership": {
+        "score": "Partly",
+        "evidence": "I will arrange a collection",
+        "reason": "Arranges the collection, then passes the customer to the courier and the warehouse."
+      }
+    }
+  ]
+}

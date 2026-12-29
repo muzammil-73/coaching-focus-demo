@@ -1,0 +1,22 @@
+{
+  "note": "Fixed templates. The page only fills in {rep}, {topic} and {line}. Nothing is generated.",
+  "coach": {
+    "acknowledgement": {
+      "with_line": "{rep}, let's look at your chat about {topic}. You wrote: \"{line}\" What had the customer just told you or asked you, and how would they know you had read it?",
+      "without_line": "{rep}, let's look at your chat about {topic}. What did the customer tell you or ask you, and how would they know you had read it?"
+    },
+    "empathy": {
+      "with_line": "{rep}, let's look at your chat about {topic}. You wrote: \"{line}\" What do you think that day was like for the customer, and what one sentence could show you noticed?",
+      "without_line": "{rep}, let's look at your chat about {topic}. What do you think that day was like for the customer, and what one sentence could show you noticed?"
+    },
+    "ownership": {
+      "with_line": "{rep}, let's look at your chat about {topic}. You wrote: \"{line}\" After reading that, who would the customer think is looking after this? What could you say so the answer is you?",
+      "without_line": "{rep}, let's look at your chat about {topic}. At the end, who would the customer think is looking after this? What could you say so the answer is you?"
+    }
+  },
+  "maintain": {
+    "acknowledgement": "{rep}, all three skills are strong in these chats, so keep doing what you do. If you want a stretch, try Acknowledgement: how could you show you caught the detail a customer mentions only once?",
+    "empathy": "{rep}, all three skills are strong in these chats, so keep doing what you do. If you want a stretch, try Empathy: how could you recognize the feeling when a customer only gives you the facts?",
+    "ownership": "{rep}, all three skills are strong in these chats, so keep doing what you do. If you want a stretch, try Ownership: how could you show you are staying with it when another team has to do the work?"
+  }
+}

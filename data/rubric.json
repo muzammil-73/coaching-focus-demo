@@ -1,0 +1,73 @@
+{
+  "scale_label": "provisional sample anchors",
+  "company": "Brindlemoor Home, a fictional online homeware shop",
+  "tie_break_order": [
+    "acknowledgement",
+    "empathy",
+    "ownership"
+  ],
+  "skills": {
+    "acknowledgement": {
+      "name": "Acknowledgement",
+      "question": "Did the rep respond to what the customer actually said?",
+      "meaning": "The rep answers the question that was asked, or reflects the customer's own details back, so the customer can tell the message was read.",
+      "not_enough": "A greeting, a thank-you for writing in, or an answer to a question nobody asked.",
+      "example": "Two $64 payments for one set of curtains, I can see both of them here.",
+      "anchors": {
+        "Demonstrated": "Responds to the specific thing the customer said.",
+        "Partly": "Responds to some of it, or only after being asked again.",
+        "Not observed": "Talks past the customer, or answers something else."
+      }
+    },
+    "empathy": {
+      "name": "Empathy",
+      "question": "Did the rep recognize how this feels, or what trouble it caused?",
+      "meaning": "The rep puts the customer's feeling or inconvenience into words. It is about the customer's experience, not about the fix.",
+      "not_enough": "The word 'sorry' alone. Fixing the problem quickly without a word about what it cost the customer.",
+      "example": "Two Mondays spent waiting in for nothing would make me furious too.",
+      "anchors": {
+        "Demonstrated": "Names this customer's feeling or trouble.",
+        "Partly": "A general nod, such as 'sorry for the inconvenience'.",
+        "Not observed": "Nothing, or only a bare 'sorry'."
+      }
+    },
+    "ownership": {
+      "name": "Ownership",
+      "question": "Did the rep show they were willing to take this on?",
+      "meaning": "The rep makes it clear, in the first person, that they will help and stay with it. It is about the rep's commitment, not about the customer's feelings.",
+      "not_enough": "Stating a next step or a policy, such as 'refunds take five working days'. That tells the customer what happens, not who will help.",
+      "example": "I'll check on it tomorrow morning and write to you either way.",
+      "anchors": {
+        "Demonstrated": "Personally commits to seeing it through.",
+        "Partly": "Takes one action, then hands the rest over.",
+        "Not observed": "Only states a process, or sends the customer elsewhere."
+      }
+    }
+  },
+  "telling_them_apart": [
+    {
+      "line": "Nine days with no rug, after taking a day off for it. That's maddening.",
+      "empathy": "Yes",
+      "ownership": "No",
+      "why": "It recognizes the trouble but offers nothing."
+    },
+    {
+      "line": "I'll call the courier now and stay on it until I have a date for you.",
+      "empathy": "No",
+      "ownership": "Yes",
+      "why": "It is a personal commitment but says nothing about the lost day."
+    },
+    {
+      "line": "The courier will contact you within two days.",
+      "empathy": "No",
+      "ownership": "No",
+      "why": "It is only a next step."
+    },
+    {
+      "line": "You've lost a day's work to this already, so let me do the chasing from here.",
+      "empathy": "Yes",
+      "ownership": "Yes",
+      "why": "It recognizes the cost and then takes over."
+    }
+  ]
+}

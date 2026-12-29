@@ -1,0 +1,32 @@
+{
+  "chat_id": "c20",
+  "rep": "Elif",
+  "kind": "confused_customer",
+  "topic": "two similar paint colours",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "What's the difference between Oat and Oatmeal paint? I've already painted one wall and now I can't tell which I bought. I could cry."
+    },
+    {
+      "from": "rep",
+      "text": "Oat is a bit yellower and Oatmeal is a bit greyer."
+    },
+    {
+      "from": "customer",
+      "text": "OK but which one is on my wall??"
+    },
+    {
+      "from": "rep",
+      "text": "Ah, paint mix-ups happen to everyone! Do you have the tin?"
+    },
+    {
+      "from": "customer",
+      "text": "I threw it out."
+    },
+    {
+      "from": "rep",
+      "text": "Leave it with me. I'll look up your order, find the exact tin, and message you the code in ten minutes."
+    }
+  ]
+}

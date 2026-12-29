@@ -1,0 +1,32 @@
+{
+  "chat_id": "c19",
+  "rep": "Elif",
+  "kind": "damaged_or_missing",
+  "topic": "a faulty kettle",
+  "messages": [
+    {
+      "from": "customer",
+      "text": "The kettle I bought last month has died. No hot tea during the coldest week of the year, brilliant."
+    },
+    {
+      "from": "rep",
+      "text": "A dead kettle in a freezing week is miserable, I'd be fed up too."
+    },
+    {
+      "from": "customer",
+      "text": "Can I get a new one?"
+    },
+    {
+      "from": "rep",
+      "text": "Yes, it's under warranty. I can log the claim for you if you send a photo of the label."
+    },
+    {
+      "from": "customer",
+      "text": "Here's the photo."
+    },
+    {
+      "from": "rep",
+      "text": "Thank you, the claim is logged. The warranty team will reply within three days."
+    }
+  ]
+}
