@@ -1,5 +1,7 @@
 # Coaching Focus Demo
 
+**Live demo:** https://muzammil-73.github.io/coaching-focus-demo/
+
 Helps a customer-service coach decide **which one skill to coach each rep on next**, and shows why.
 A second view compares an automatic scorer with the coach, so you can see whether the scorer can be trusted.
 
@@ -8,8 +10,8 @@ A second view compares an automatic scorer with the coach, so you can see whethe
 
 ## Open the demo
 
-Download or clone this folder and double-click `docs/index.html`. It is one file and works offline.
-It also works on GitHub Pages: in the repository settings, publish the `docs` folder of the main branch.
+Open the [live demo](https://muzammil-73.github.io/coaching-focus-demo/), or download this folder and double-click
+`docs/index.html`. It is one file and works offline.
 
 ## What you will see
 
